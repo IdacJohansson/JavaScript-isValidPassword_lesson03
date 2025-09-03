@@ -1,9 +1,6 @@
-# JavaScript-isValidPassword_lesson03
+# JavaScript isValidPassword function
 
-### Instructions
-
-Write a isValidPassword function
-It accepts 2 arguments: password and username
+A function that accepts 2 arguments: password and username
 
 Password must:
 
@@ -11,5 +8,5 @@ Password must:
 - cannot contain spaces
 - cannot contain the username
 
-If all requirements are met, return true,
-otherwise return false
+If all requirements are met, it returns true,
+else return false
