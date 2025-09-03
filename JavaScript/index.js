@@ -25,8 +25,6 @@ console.log(isValidPassword("password", "user"));
 
 
 
-// OBS! Extra function to try out password and username in form
-
 function isValidPasswordForm() {
   const username = document.getElementById("usn").value;
   const password = document.getElementById("psw").value;
